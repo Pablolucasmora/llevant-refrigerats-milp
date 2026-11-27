@@ -1,0 +1,5 @@
+pyomo
+matplotlib
+highspy
+# gurobipy es opcional (solver por defecto) y necesita licencia de Gurobi.
+# Sin licencia: SOLVER=appsi_highs python modelo.py
