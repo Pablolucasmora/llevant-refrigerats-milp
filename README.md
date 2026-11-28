@@ -64,3 +64,5 @@ El script resuelve el caso base, muestra y valida la solución, ejecuta los dos 
 Pablo Lucas Mora, Joaquín Serena Morales y Miguel Gil Jiménez.
 
 Trabajo académico (TR1) de la asignatura Métodos Cuantitativos de Organización Industrial, Universitat Politècnica de València (UPV).
+
+Se ha usado IA como complemento y ayuda para escribir parte del código, la documentación y la preparación del repositorio. El planteamiento del modelo, las decisiones y el desarrollo del trabajo son de los autores.
